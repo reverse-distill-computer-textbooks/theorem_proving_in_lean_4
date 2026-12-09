@@ -1,0 +1,67 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Getting oriented",
+    "part": "Terms and evidence"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Dependent types",
+    "part": "Terms and evidence"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Propositions as types",
+    "part": "Terms and evidence"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Quantifiers and equality",
+    "part": "Terms and evidence"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Building proofs with tactics",
+    "part": "Proof development"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Working in the prover",
+    "part": "Proof development"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Inductive families",
+    "part": "Data and induction"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Recursion and induction",
+    "part": "Data and induction"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Structured data",
+    "part": "Data and induction"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Instance search",
+    "part": "Instances and assumptions"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Focused rewriting",
+    "part": "Instances and assumptions"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Axioms and computation",
+    "part": "Instances and assumptions"
+  }
+]
